@@ -1,0 +1,147 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy)",
+  "emotional_tone": "Warm, inviting, grounded, tactile, and inspiring.",
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Outfit",
+        "description": "Modern, friendly, and clean sans-serif with subtle geometric curves that feel organic.",
+        "import_url": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      },
+      "body": {
+        "family": "Manrope",
+        "description": "Highly legible, modern sans-serif that pairs perfectly with Outfit.",
+        "import_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap"
+      }
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-forest-900 leading-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight text-forest-900",
+      "h3": "text-xl sm:text-2xl font-medium text-forest-800",
+      "h4": "text-lg sm:text-xl font-medium text-forest-800",
+      "body": "text-base text-forest-700 leading-relaxed",
+      "small": "text-sm text-forest-600",
+      "overline": "text-xs font-semibold uppercase tracking-[0.2em] text-sage-600"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#FAF9F6",
+        "alt": "#F4F1DE"
+      },
+      "primary": {
+        "DEFAULT": "#588157",
+        "hover": "#3A5A40",
+        "foreground": "#FFFFFF"
+      },
+      "secondary": {
+        "DEFAULT": "#E07A5F",
+        "hover": "#D96C4E",
+        "foreground": "#FFFFFF"
+      },
+      "text": {
+        "heading": "#1D231F",
+        "body": "#2B2D26",
+        "muted": "#5C635A"
+      },
+      "border": "#E8E6D9",
+      "card": "#FFFFFF"
+    },
+    "tailwind_config_extension": {
+      "colors": {
+        "sand": {
+          "50": "#FAF9F6",
+          "100": "#F4F1DE",
+          "200": "#E8E6D9"
+        },
+        "sage": {
+          "50": "#F0F4F1",
+          "100": "#DCE5DD",
+          "500": "#588157",
+          "600": "#3A5A40",
+          "700": "#2D4732"
+        },
+        "terracotta": {
+          "50": "#FDF6F4",
+          "500": "#E07A5F",
+          "600": "#D96C4E"
+        },
+        "forest": {
+          "600": "#5C635A",
+          "700": "#2B2D26",
+          "800": "#242620",
+          "900": "#1D231F"
+        }
+      }
+    }
+  },
+  "layout_and_spacing": {
+    "strategy": "Generous Spacing Philosophy with Bento Grids for Recipe Cards and Dashboards",
+    "padding": "Containers should use p-6 to p-12 for breathing room. Inner card padding must be at least p-6.",
+    "border_radius": "Use rounded-2xl or rounded-3xl for cards and images to evoke organic softness. Use rounded-full for tags and pills.",
+    "alignment": "Left-align dense text and ingredients. Center-align hero text if balanced.",
+    "grid_patterns": {
+      "dashboard": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "recipe_feed": "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
+    }
+  },
+  "surfaces_and_shadows": {
+    "cards": "Flat solid background (bg-white) with 1px delicate border (border-sand-200) and very soft ambient shadow (shadow-sm). No heavy glassmorphism for this domain.",
+    "shadows": {
+      "sm": "0 2px 8px rgba(43, 45, 38, 0.04)",
+      "md": "0 8px 24px rgba(43, 45, 38, 0.06)",
+      "lg": "0 12px 32px rgba(43, 45, 38, 0.08)"
+    },
+    "hero_overlay": "For images with text on top, use a gradient overlay: bg-gradient-to-t from-forest-900/60 via-forest-900/20 to-transparent. Never a flat block."
+  },
+  "motion_and_interaction": {
+    "hover_states": "-translate-y-1 shadow-md transition-all duration-300 ease-out. Primary buttons must brighten or change hue slightly on hover.",
+    "transitions": "Use transition-transform and transition-opacity. Do not use transition-all indiscriminately.",
+    "entrance": "Staggered fade-up for recipe grids and dashboard items."
+  },
+  "component_customizations": {
+    "shadcn_ui": {
+      "button": "Rounded-full for main CTAs, rounded-xl for secondary. High contrast text.",
+      "input": "Rounded-xl, bg-sand-50, border-sand-200, focus:ring-sage-500 focus:border-sage-500.",
+      "card": "Rounded-3xl, border-sand-200, shadow-sm, overflow-hidden.",
+      "badge": "Rounded-full, bg-sage-50 text-sage-700 or bg-terracotta-50 text-terracotta-600."
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Soft, rounded corners, stroke-width 1.5 or 2."
+    }
+  },
+  "image_urls": [
+    {
+      "url": "https://images.unsplash.com/photo-1760445530191-55f1d7a8cfd6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwzfHxmcmVzaCUyMGNvb2tpbmclMjBpbmdyZWRpZW50cyUyMHJ1c3RpYyUyMHRhYmxlfGVufDB8fHx8MTc3NTEzODU0M3ww&ixlib=rb-4.1.0&q=85",
+      "category": "hero",
+      "description": "Fresh cooking ingredients on a rustic table. Ideal for Landing Page hero background."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1771995356656-3a5e975318e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwzfHxoZWFsdGh5JTIwZGVsaWNpb3VzJTIwcGxhdGVkJTIwbWVhbHxlbnwwfHx8fDE3NzUxMzg1NDN8MA&ixlib=rb-4.1.0&q=85",
+      "category": "recipe_feature_1",
+      "description": "Healthy salmon plated meal. Use as a showcase or featured recipe image."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1763867641064-ede1720da844?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwxfHxoZWFsdGh5JTIwZGVsaWNpb3VzJTIwcGxhdGVkJTIwbWVhbHxlbnwwfHx8fDE3NzUxMzg1NDN8MA&ixlib=rb-4.1.0&q=85",
+      "category": "recipe_feature_2",
+      "description": "Grilled chicken meal. Use for a featured recipe or recipe card."
+    },
+    {
+      "url": "https://images.pexels.com/photos/4781442/pexels-photo-4781442.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "about_or_generator",
+      "description": "Woman cooking in a sunny kitchen. Use alongside the AI recipe generator section or about section to add a human touch."
+    }
+  ],
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. Do NOT use default Tailwind blue or generic grays. Tint neutral colors with the defined sand/forest hues.",
+    "Use pure HTML/Tailwind for the landing page layout to allow creative freedom and bento-box styling. Use customized Shadcn UI for internal dashboard/auth forms.",
+    "Ensure all interactive elements have explicit hover and focus states.",
+    "All interactive elements (buttons, inputs, links, tabs) MUST have a data-testid attribute in kebab-case (e.g., data-testid='generate-recipe-button').",
+    "Implement the Outfit and Manrope fonts by adding the Google Fonts links to the HTML head and extending tailwind.config.js.",
+    "Do NOT use placeholder image URLs like via.placeholder.com. ONLY use the provided image URLs.",
+    "Ensure color contrast meets WCAG AA standards, particularly when placing text over the hero image."
+  ]
+}

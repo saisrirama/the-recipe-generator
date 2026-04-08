@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Manrope', sans-serif;
+    background-color: #FAF9F6;
+    color: #2B2D26;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #F4F1DE;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #588157;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3A5A40;
+  }
+}
+
+@layer utilities {
+  /* Animation classes */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  .animate-fade-in-delay-1 {
+    animation: fadeIn 0.5s ease-out 0.1s forwards;
+    opacity: 0;
+  }
+
+  .animate-fade-in-delay-2 {
+    animation: fadeIn 0.5s ease-out 0.2s forwards;
+    opacity: 0;
+  }
+
+  .animate-fade-in-delay-3 {
+    animation: fadeIn 0.5s ease-out 0.3s forwards;
+    opacity: 0;
+  }
+}
+
+/* Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@layer components {
+  /* Loader animation */
+  .loader {
+    width: 24px;
+    height: 24px;
+    border: 3px solid #E8E6D9;
+    border-top-color: #588157;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+
+  /* Button transitions */
+  .btn-primary {
+    @apply bg-sage-500 text-white font-medium rounded-full px-6 py-3 transition-all duration-300;
+  }
+
+  .btn-primary:hover {
+    @apply bg-sage-600 shadow-md;
+    transform: translateY(-2px);
+  }
+
+  .btn-secondary {
+    @apply bg-terracotta-500 text-white font-medium rounded-full px-6 py-3 transition-all duration-300;
+  }
+
+  .btn-secondary:hover {
+    @apply bg-terracotta-600 shadow-md;
+    transform: translateY(-2px);
+  }
+
+  /* Card hover effect */
+  .card-hover {
+    @apply transition-all duration-300;
+  }
+
+  .card-hover:hover {
+    @apply shadow-md;
+    transform: translateY(-4px);
+  }
+
+  /* Input styles */
+  .input-field {
+    @apply w-full rounded-xl bg-sand-50 border border-sand-200 px-4 py-3 text-forest-700 transition-all duration-200;
+  }
+  
+  .input-field::placeholder {
+    @apply text-forest-600 opacity-50;
+  }
+  
+  .input-field:focus {
+    @apply outline-none ring-2 ring-sage-500 border-sage-500;
+  }
+
+  /* Tag styles */
+  .tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-sage-50 text-sage-700;
+  }
+
+  .tag-terracotta {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-terracotta-50 text-terracotta-600;
+  }
+
+  /* Ingredient tags */
+  .ingredient-tag {
+    @apply inline-flex items-center gap-1 px-3 py-1.5 bg-sand-100 text-forest-700 rounded-full text-sm font-medium transition-all duration-200;
+  }
+
+  .ingredient-tag button {
+    @apply transition-colors;
+  }
+  
+  .ingredient-tag button:hover {
+    @apply text-terracotta-500;
+  }
+}
